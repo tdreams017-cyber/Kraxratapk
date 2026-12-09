@@ -1,0 +1,6 @@
+{
+  "name": "كراكس روت",
+  "description": "تطبيق كراكس روت للرقابة الأبوية المتكاملة 2027 لإدارة وقت الشاشة، حظر التطبيقات، تصفية المحتوى، وجداول النوم والتركيز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
